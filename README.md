@@ -2,8 +2,8 @@
 
 <img src="banner.svg" alt="Paulo Henrique, full stack and infrastructure developer" width="100%">
 
-[![ProxManager stars](https://img.shields.io/github/stars/pauloswear/proxmanager?style=flat-square&label=ProxManager%20stars&color=2ea043)](https://github.com/pauloswear/proxmanager)
-[![ProxManager forks](https://img.shields.io/github/forks/pauloswear/proxmanager?style=flat-square&label=Forks&color=2f81f7)](https://github.com/pauloswear/proxmanager/forks)
+[![ProxManager stars](https://img.shields.io/github/stars/phstack/proxmanager?style=flat-square&label=ProxManager%20stars&color=2ea043)](https://github.com/phstack/proxmanager)
+[![ProxManager forks](https://img.shields.io/github/forks/phstack/proxmanager?style=flat-square&label=Forks&color=2f81f7)](https://github.com/phstack/proxmanager/forks)
 ![Based in Brazil](https://img.shields.io/badge/Based%20in-Brazil-2f81f7?style=flat-square)
 
 I build web apps, desktop tools and the infrastructure they run on.
@@ -29,9 +29,9 @@ I build web apps, desktop tools and the infrastructure they run on.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**ProxManager**](https://github.com/pauloswear/proxmanager) | Node metrics, VM power controls, and SPICE, VNC and RDP access | `Python` `PyQt5` |
-| [**Tuya Dash**](https://github.com/pauloswear/tuya-home) | Web dashboard for Tuya / Smart Life plugs and lights | `Python` `FastAPI` `Docker` |
-| [**StaticSetter**](https://github.com/pauloswear/StaticSetter) | Sets a static IP address on Linux and Windows | `Python` |
+| [**ProxManager**](https://github.com/phstack/proxmanager) | Node metrics, VM power controls, and SPICE, VNC and RDP access | `Python` `PyQt5` |
+| [**Tuya Dash**](https://github.com/phstack/tuya-home) | Web dashboard for Tuya / Smart Life plugs and lights | `Python` `FastAPI` `Docker` |
+| [**StaticSetter**](https://github.com/phstack/StaticSetter) | Sets a static IP address on Linux and Windows | `Python` |
 
 ### Open source contributions
 
