@@ -1,17 +1,29 @@
 <div align="center">
 
-<img src="banner.svg" alt="Paulo Henrique, full stack and infrastructure developer" width="100%">
+<img src="banner.svg" alt="Paulo Henrique, founder, technical lead and full stack developer" width="100%">
 
 [![ProxManager stars](https://img.shields.io/github/stars/phstack/proxmanager?style=flat-square&label=ProxManager%20stars&color=2ea043)](https://github.com/phstack/proxmanager)
 [![ProxManager forks](https://img.shields.io/github/forks/phstack/proxmanager?style=flat-square&label=Forks&color=2f81f7)](https://github.com/phstack/proxmanager/forks)
 ![Based in Brazil](https://img.shields.io/badge/Based%20in-Brazil-2f81f7?style=flat-square)
 
-I build web apps, desktop tools and the infrastructure they run on.
+Founder of three companies and technical lead since 2019. I build microservice platforms, web and desktop apps, and the infrastructure they run on.
 
 </div>
 
+### Experience
+
+**Founder & Technical Lead**, three companies
+
+| Since | Role |
+|---|---|
+| **2019** | Founded the company and built its microservice platform from the ground up. Still leading it today |
+| **2024** | Founder and technical lead of a second company |
+| **2026** | Founder and technical lead of a third company |
+
 ### Highlights
 
+- 🧩 **Microservices**: platform built from zero and led since 2019
+- 🔍 **Reverse engineering**: Android, desktop and web, including SSL pinning bypass and HTTPS traffic inspection
 - 🖥️ **Proxmox tooling**: author of ProxManager, a native desktop client for managing Proxmox VE virtual machines
 - 🏠 **Self-hosted smart home**: live energy readings, cost history and schedules on your own network
 - 🦀 **Open source in Rust**: contributions accepted in `whatsapp-rust`, `fastframe` and `zapfast`
@@ -23,6 +35,7 @@ I build web apps, desktop tools and the infrastructure they run on.
 | **Web applications** | React and TypeScript frontends with Go and Python backends |
 | **Desktop apps** | Native tools in Python with PyQt5, and Rust contributions |
 | **Infrastructure** | Docker, Linux, Proxmox VE and deployment tooling |
+| **Reverse engineering** | App analysis, SSL pinning, traffic interception, and protocol and API research |
 | **Integrations** | Device and service APIs, such as Proxmox and Tuya |
 
 ### Projects
@@ -41,4 +54,8 @@ I build web apps, desktop tools and the infrastructure they run on.
 
 ### Stack
 
-`Python` `Go` `TypeScript` `Rust` `React` `FastAPI` `MySQL` `Redis` `Docker` `Linux` `Proxmox VE`
+**Development:** `Python` `Go` `TypeScript` `Rust` `React` `FastAPI`
+
+**Data and infrastructure:** `MySQL` `Redis` `Docker` `Linux` `Proxmox VE`
+
+**Reverse engineering:** `Frida` `Burp Suite` `JADX` `MITM`
